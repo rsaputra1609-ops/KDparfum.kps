@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KD Parfum Store</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+header{
+    background:#000;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid #FFD700;
+}
+
+.logo{
+    color:#FFD700;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=1200');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#FFD700;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 35px;
+    background:#FFD700;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.judul{
+    text-align:center;
+    color:#FFD700;
+    margin-bottom:40px;
+}
+
+.produk-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#181818;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,215,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card h3{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.harga{
+    font-size:24px;
+    color:#FFD700;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.btn{
+    display:block;
+    text-align:center;
+    background:#FFD700;
+    color:black;
+    text-decoration:none;
+    padding:12px;
+    border-radius:10px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.keunggulan{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:60px;
+}
+
+.box{
+    background:#181818;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+    border-top:2px solid #FFD700;
+    margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KD PARFUM</div>
+
+```
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Kontak</a>
+</nav>
+```
+
+</header>
+
+<section class="hero">
+    <h1>KD PARFUM STORE</h1>
+
+```
+<p>Parfum Original • Premium • Tahan Lama</p>
+
+<a href="https://wa.me/6281234567890" class="hero-btn">
+    Pesan Sekarang
+</a>
+```
+
+</section>
+
+<div class="container">
+
+<h2 class="judul">Produk Unggulan</h2>
+
+<div class="produk-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600">
+
+<div class="card-body">
+<h3>Dior Sauvage</h3>
+<p>Fresh • Woody • Maskulin</p>
+<p>Ketahanan 8-12 Jam</p>
+
+<div class="harga">
+Rp1.450.000
+</div>
+
+<a href="https://wa.me/6281234567890" class="btn">
+Pesan WhatsApp
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600">
+
+<div class="card-body">
+<h3>Bleu de Chanel</h3>
+<p>Citrus • Elegant • Premium</p>
+<p>Ketahanan 8-10 Jam</p>
+
+<div class="harga">
+Rp1.700.000
+</div>
+
+<a href="https://wa.me/6281234567890" class="btn">
+Pesan WhatsApp
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=600">
+
+<div class="card-body">
+<h3>Versace Eros</h3>
+<p>Fresh • Mint • Vanilla</p>
+<p>Ketahanan 7-10 Jam</p>
+
+<div class="harga">
+Rp1.250.000
+</div>
+
+<a href="https://wa.me/6281234567890" class="btn">
+Pesan WhatsApp
+</a>
+</div>
+</div>
+
+</div>
+
+<div class="keunggulan">
+
+<div class="box">
+✅ 100% Original
+</div>
+
+<div class="box">
+🚚 Pengiriman Cepat
+</div>
+
+<div class="box">
+💎 Premium Quality
+</div>
+
+<div class="box">
+📞 Support 24 Jam
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 KD Parfum Store
+</footer>
+
+</body>
+</html>
